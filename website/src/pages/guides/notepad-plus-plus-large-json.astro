@@ -16,7 +16,7 @@ const faqItems = [
   },
   {
     q: 'How do I view large JSON on Windows without Notepad++?',
-    a: "Install Pandia for Windows, then drag the file in. It streams the file rather than loading it, so there's no practical size cap on opening, and it gives you a tree, grid and search.",
+    a: "Install Pandia for Windows, then drag the file in. It streams the file rather than loading it, so it opens files up to 10 GB, and it gives you a tree, grid and search.",
   },
   {
     q: 'Can I pretty-print a huge minified JSON file?',
@@ -69,7 +69,7 @@ const faqItems = [
   can't offer.</p>
   <ol>
     <li>Download Pandia for <a href="/json-viewer-windows">Windows</a> (<code>.msi</code> or portable <code>.exe</code>).</li>
-    <li>Drag your JSON file onto the window — it opens immediately, however big.</li>
+    <li>Drag your JSON file onto the window — it opens immediately, up to 10 GB.</li>
     <li>Use the Tree to navigate, the Grid to sort and filter arrays, and search across the whole document.</li>
   </ol>
 
@@ -79,7 +79,7 @@ const faqItems = [
       <tr><th></th><th>Notepad++</th><th>Pandia</th></tr>
     </thead>
     <tbody>
-      <tr><td>Opens raw text</td><td>Yes, under ~2 GB</td><td>Yes, no cap</td></tr>
+      <tr><td>Opens raw text</td><td>Yes, under ~2 GB</td><td>Yes, up to 10 GB</td></tr>
       <tr><td>JSON tree &amp; structure</td><td>Plugin, crashes on big files</td><td>Built in, streamed</td></tr>
       <tr><td>Pretty-print large JSON</td><td>Explodes line count</td><td>Renders from the slice</td></tr>
       <tr><td>Validation &amp; type generation</td><td>No</td><td>Yes</td></tr>

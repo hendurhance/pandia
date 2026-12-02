@@ -16,7 +16,7 @@ import DocsLayout from '../../layouts/DocsLayout.astro';
 
   <h2>I can't edit or export a very large file</h2>
   <p>Whole-document operations — full edit, export, schema-validation and JSON Schema generation —
-  are capped at <strong>200 MB</strong>. Opening and browsing the file still work at any size, and
+  are capped at <strong>200 MB</strong>. Opening and browsing the file still work up to 10 GB, and
   most type-generation targets (TypeScript, Rust, Go and the rest) infer their shape lazily and
   work above the ceiling too; only those whole-document operations are unavailable. See
   <a href="/docs/performance">Large files</a> for the full picture.</p>

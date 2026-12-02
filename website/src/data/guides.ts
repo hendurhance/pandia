@@ -13,9 +13,9 @@ export const guides: Guide[] = [
     cardTitle: 'Postman response too large?',
     title: 'Postman Response Too Large? Open It in Pandia',
     description:
-      'Postman says "Maximum response size reached" or freezes on a big JSON response? Paste the request into Pandia as cURL, or save the response, and open it at any size. Free.',
+      'Postman says "Maximum response size reached" or freezes on a big JSON response? Paste the request into Pandia as cURL, or save the response, and open it, up to 10 GB. Free.',
     blurb:
-      'Postman renders responses up to 50 MB by default. Paste the request into Pandia as cURL to get the response at any size, or save it with Send and Download and open the file.',
+      'Postman renders responses up to 50 MB by default. Paste the request into Pandia as cURL to get the full response, or save it with Send and Download and open the file.',
     datePublished: '2026-10-30',
   },
   {
@@ -33,7 +33,7 @@ export const guides: Guide[] = [
     cardTitle: 'How to open a large JSON file',
     title: 'Open a Large JSON File on Windows, Mac & Linux',
     description:
-      "Large JSON file won't open? Open and view multi-gigabyte JSON on Windows, Mac and Linux without freezing, crashing or size limits. Free and offline.",
+      "Large JSON file won't open? Open and view multi-gigabyte JSON on Windows, Mac and Linux without freezing or crashing, up to 10 GB. Free and offline.",
     blurb:
       'Your editor freezes, the browser tab crashes, the online tool says "file too large". Here is why big JSON breaks ordinary tools — and how to open hundreds of MB or multiple GB instantly.',
     datePublished: '2026-07-20',

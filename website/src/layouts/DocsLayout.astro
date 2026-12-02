@@ -135,17 +135,17 @@ const techArticle = {
     .pandia-page.docs-page .docs-side-head { display: none; }
     .pandia-page.docs-page .docs-nav-group + .docs-nav-group { margin-top: 26px; }
     .pandia-page.docs-page .docs-nav-cat {
-      font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
-      color: var(--page-faint); margin-bottom: 10px;
+      font-family: var(--disp); font-size: var(--fs-md); font-weight: 600; color: var(--page-text);
+      padding: 0 12px; margin-bottom: 4px;
     }
     .pandia-page.docs-page .docs-nav ul { list-style: none; display: flex; flex-direction: column; }
     .pandia-page.docs-page .docs-nav a {
-      display: block; font-family: var(--mono); font-size: 13px; color: var(--page-dim);
+      display: block; font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-dim);
       padding: 6px 12px; transition: color var(--dur) var(--ease);
     }
     .pandia-page.docs-page .docs-nav a:hover { color: var(--page-text); }
     .pandia-page.docs-page .docs-nav a.on { color: var(--accent-text); background: var(--accent-soft); }
-    .pandia-page.docs-page .docs-gh { display: block; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--page-rule); font-family: var(--mono); font-size: 12px; color: var(--page-faint); }
+    .pandia-page.docs-page .docs-gh { display: block; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--page-rule); font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-faint); }
     .pandia-page.docs-page .docs-gh:hover { color: var(--page-text); }
 
     .pandia-page.docs-page .docs-main { min-width: 0; display: flex; flex-direction: column; padding: 0 56px; }
@@ -155,29 +155,29 @@ const techArticle = {
     .pandia-page.docs-page .docs-pn-a { display: flex; flex-direction: column; gap: 5px; padding: 16px 18px; border: 1px solid var(--page-rule); transition: border-color var(--dur) var(--ease); }
     .pandia-page.docs-page .docs-pn-a.next { text-align: right; }
     .pandia-page.docs-page .docs-pn-a:hover { border-color: var(--accent-line); }
-    .pandia-page.docs-page .docs-pn-a span { font-family: var(--mono); font-size: 11px; color: var(--page-faint); }
-    .pandia-page.docs-page .docs-pn-a b { font-family: var(--disp); font-size: 15px; font-weight: 600; color: var(--page-text); }
+    .pandia-page.docs-page .docs-pn-a span { font-family: var(--mono); font-size: var(--fs-xs); color: var(--page-faint); }
+    .pandia-page.docs-page .docs-pn-a b { font-family: var(--disp); font-size: var(--fs-base); font-weight: 600; color: var(--page-text); }
 
     .pandia-page.docs-page .docs-foot {
       display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
       margin-top: 40px; padding: 22px 0 56px; border-top: 1px solid var(--page-rule);
-      font-family: var(--mono); font-size: 12px; color: var(--page-faint); letter-spacing: 0.02em;
+      font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-faint); letter-spacing: 0.02em;
     }
     .pandia-page.docs-page .docs-foot-links { display: flex; gap: 18px; flex-wrap: wrap; }
     .pandia-page.docs-page .docs-foot a { color: var(--page-dim); }
     .pandia-page.docs-page .docs-foot a:hover { color: var(--page-text); }
 
     .pandia-page.docs-page .docs-toc { position: sticky; top: 62px; align-self: start; max-height: calc(100vh - 62px); overflow-y: auto; padding: 52px 24px 40px 8px; }
-    .pandia-page.docs-page .docs-toc-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--page-faint); margin-bottom: 12px; }
-    .pandia-page.docs-page .docs-toc a { display: block; font-family: var(--mono); font-size: 12px; color: var(--page-dim); padding: 5px 0 5px 12px; border-left: 1px solid var(--page-rule); line-height: 1.4; }
+    .pandia-page.docs-page .docs-toc-label { font-family: var(--disp); font-size: var(--fs-md); font-weight: 600; color: var(--page-text); margin-bottom: 10px; }
+    .pandia-page.docs-page .docs-toc a { display: block; font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-dim); padding: 5px 0 5px 12px; border-left: 1px solid var(--page-rule); line-height: 1.4; }
     .pandia-page.docs-page .docs-toc a:hover { color: var(--page-text); }
-    .pandia-page.docs-page .docs-toc a.h3 { padding-left: 24px; font-size: 11.5px; }
+    .pandia-page.docs-page .docs-toc a.h3 { padding-left: 24px; font-size: var(--fs-xs); }
     .pandia-page.docs-page .docs-toc a.active { color: var(--accent-text); border-left-color: var(--accent-text); }
 
     .pandia-page.docs-page .docs-side-toggle {
       display: none; position: fixed; bottom: 20px; left: 20px; z-index: 90;
       align-items: center; gap: 8px; padding: 10px 16px; background: var(--accent); color: #1b0e07;
-      font-family: var(--mono); font-size: 12.5px; font-weight: 600; border: 0; cursor: pointer;
+      font-family: var(--mono); font-size: var(--fs-sm); font-weight: 600; border: 0; cursor: pointer;
       box-shadow: 0 8px 24px -8px rgba(255,106,58,0.6);
     }
     .pandia-page.docs-page .docs-side-scrim { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 95; }
@@ -197,8 +197,8 @@ const techArticle = {
       }
       .pandia-page.docs-page.side-open .docs-side { transform: none; }
       .pandia-page.docs-page.side-open .docs-side-scrim { display: block; }
-      .pandia-page.docs-page .docs-side-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--page-faint); }
-      .pandia-page.docs-page .docs-side-close { background: 0; border: 0; color: var(--page-dim); font-size: 16px; cursor: pointer; }
+      .pandia-page.docs-page .docs-side-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; font-family: var(--disp); font-size: var(--fs-base); font-weight: 600; color: var(--page-text); }
+      .pandia-page.docs-page .docs-side-close { background: 0; border: 0; color: var(--page-dim); font-size: var(--fs-base); cursor: pointer; }
       .pandia-page.docs-page .docs-side-toggle { display: flex; }
       .pandia-page.docs-page .docs-pn { grid-template-columns: 1fr; }
     }

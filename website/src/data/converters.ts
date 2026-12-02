@@ -27,7 +27,7 @@ const ARRAY_INPUT = `[
 ]`;
 
 const localAngle = (verb: string) =>
-  `Because Pandia runs on your machine, you can ${verb} a multi-gigabyte file without pasting it into a website — nothing is uploaded, and there's no size limit on opening.`;
+  `Because Pandia runs on your machine, you can ${verb} a multi-gigabyte file without pasting it into a website — nothing is uploaded, and it opens files up to 10 GB.`;
 
 export const converters: Converter[] = [
   {
@@ -35,7 +35,7 @@ export const converters: Converter[] = [
     kind: 'type',
     name: 'TypeScript',
     title: 'JSON to TypeScript — Generate Types & Interfaces',
-    description: 'Convert JSON to TypeScript interfaces, with optional and nullable fields inferred. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to TypeScript interfaces, with optional and nullable fields inferred. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate ready-to-paste TypeScript interfaces from any JSON document. Optional and nullable fields are inferred for you — no configuration, no upload.',
     inputJson: TYPE_INPUT,
     outputLang: 'TypeScript',
@@ -63,7 +63,7 @@ export const converters: Converter[] = [
     kind: 'type',
     name: 'Go',
     title: 'JSON to Go — Generate Go Structs from JSON',
-    description: 'Convert JSON to Go structs with exported fields and matching JSON tags. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Go structs with exported fields and matching JSON tags. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate Go structs — complete with `json:"…"` tags — from any JSON document. Exported field names and inferred optionals, with nothing uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'Go',
@@ -93,7 +93,7 @@ type Root struct {
     kind: 'type',
     name: 'Rust',
     title: 'JSON to Rust — Generate serde Structs from JSON',
-    description: 'Convert JSON to Rust structs that derive serde Serialize and Deserialize. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Rust structs that derive serde Serialize and Deserialize. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate serde-ready Rust structs from any JSON document. Inferred optionals, idiomatic snake_case, and nothing leaves your machine.',
     inputJson: TYPE_INPUT,
     outputLang: 'Rust',
@@ -124,7 +124,7 @@ pub struct Root {
     kind: 'type',
     name: 'Python',
     title: 'JSON to Python — Generate Dataclasses from JSON',
-    description: 'Convert JSON to Python dataclasses with type hints and Optional fields. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Python dataclasses with type hints and Optional fields. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate typed Python <code>@dataclass</code> definitions from any JSON document. Inferred optionals, idiomatic snake_case, nothing uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'Python',
@@ -157,7 +157,7 @@ class Root:
     kind: 'type',
     name: 'Zod',
     title: 'JSON to Zod — Generate Zod Schemas from JSON',
-    description: 'Convert JSON to Zod schemas you can paste straight into a project. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Zod schemas you can paste straight into a project. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate a <code>z.object(...)</code> schema from any JSON document, with an inferred TypeScript type for free. Runs locally, nothing uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'TypeScript',
@@ -188,7 +188,7 @@ export type Root = z.infer<typeof Root>;`,
     kind: 'type',
     name: 'Kotlin',
     title: 'JSON to Kotlin — Generate Data Classes from JSON',
-    description: 'Convert JSON to Kotlin data classes with nullable fields inferred. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Kotlin data classes with nullable fields inferred. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate idiomatic Kotlin <code>data class</code> definitions from any JSON document. Nullable fields are inferred, nested objects become their own classes, and nothing is uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'Kotlin',
@@ -216,7 +216,7 @@ export type Root = z.infer<typeof Root>;`,
     kind: 'type',
     name: 'Java',
     title: 'JSON to Java — Generate Java Classes from JSON',
-    description: 'Convert JSON to Java classes (POJOs) with getters and setters. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to Java classes (POJOs) with getters and setters. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate Java classes — plain POJOs with typed fields, getters and setters — from any JSON document. Boxed types and nested classes inferred, nothing uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'Java',
@@ -255,7 +255,7 @@ public class Root {
     kind: 'type',
     name: 'PHP',
     title: 'JSON to PHP — Generate PHP 8 Classes from JSON',
-    description: 'Convert JSON to modern PHP 8 classes with typed properties. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to modern PHP 8 classes with typed properties. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate modern PHP 8 classes — <code>final readonly</code> with promoted constructor properties — from any JSON document. Typed, nullable-aware, nothing uploaded.',
     inputJson: TYPE_INPUT,
     outputLang: 'PHP',
@@ -282,7 +282,7 @@ final readonly class Root
     faq: [
       { q: 'How do I generate PHP classes from JSON?', a: 'Open the Types panel in Pandia, choose PHP, and copy the generated classes into your project.' },
       { q: 'Which PHP version does the output target?', a: 'PHP 8.1+ — the output uses readonly classes and constructor property promotion. For older PHP, declare explicit properties and a constructor body instead.' },
-      { q: 'Is anything uploaded, and how big a file can it handle?', a: 'Nothing is uploaded — conversion is fully local — and there is no size limit on opening, so multi-gigabyte JSON works fine.' },
+      { q: 'Is anything uploaded, and how big a file can it handle?', a: 'Nothing is uploaded — conversion is fully local — and it opens files up to 10 GB.' },
     ],
   },
   {
@@ -290,7 +290,7 @@ final readonly class Root
     kind: 'type',
     name: 'Dart',
     title: 'JSON to Dart — Generate Flutter Model Classes',
-    description: 'Convert JSON to null-safe Dart classes with fromJson and toJson built in. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to null-safe Dart classes with fromJson and toJson built in. Runs on your machine. No upload. Free and open source.',
     sub: 'Generate null-safe Dart model classes from any JSON document — with <code>fromJson</code> and <code>toJson</code> already written, and no build step to run.',
     inputJson: TYPE_INPUT,
     outputLang: 'Dart',
@@ -390,7 +390,7 @@ final readonly class Root
     kind: 'format',
     name: 'YAML',
     title: 'JSON to YAML — Convert JSON to YAML',
-    description: 'Convert JSON to clean, readable YAML. Runs on your machine. No upload, no size limit. Free and open source.',
+    description: 'Convert JSON to clean, readable YAML. Runs on your machine. No upload. Free and open source.',
     sub: 'Turn any JSON document into clean, readable YAML. Import auto-detects either format, and export goes the other way — all on your machine.',
     inputJson: TYPE_INPUT,
     outputLang: 'YAML',
@@ -410,7 +410,7 @@ tags:
     faq: [
       { q: 'How do I convert JSON to YAML in Pandia?', a: 'Open the JSON document and choose YAML from the export menu — Pandia writes a clean .yaml file. You can also import YAML and work with it as JSON.' },
       { q: 'Is the conversion lossless?', a: 'Structure, scalar types and ordering are preserved, so round-tripping JSON → YAML → JSON keeps your data intact.' },
-      { q: 'Does it work offline and on large files?', a: 'Yes — conversion runs locally with no upload, and there is no size limit on opening the source document.' },
+      { q: 'Does it work offline and on large files?', a: 'Yes — conversion runs locally with no upload, and it opens source files up to 10 GB. Export works on documents up to 200 MB.' },
     ],
   },
   {
@@ -443,8 +443,8 @@ tags:
     kind: 'format',
     name: 'XML',
     title: 'JSON to XML — Convert JSON to XML',
-    description: 'Convert JSON to XML. Runs on your machine. No upload, no size limit. Free and open source.',
-    sub: 'Turn any JSON document into XML — and import XML back into a JSON tree. All on your machine, with no size limit on opening.',
+    description: 'Convert JSON to XML. Runs on your machine. No upload. Free and open source.',
+    sub: 'Turn any JSON document into XML — and import XML back into a JSON tree. All on your machine, and it opens files up to 10 GB.',
     inputJson: TYPE_INPUT,
     outputLang: 'XML',
     output: `<?xml version="1.0" encoding="UTF-8"?>
@@ -467,7 +467,7 @@ tags:
     faq: [
       { q: 'How do I convert JSON to XML in Pandia?', a: 'Open the JSON document and choose XML from the export menu. You can also import XML and Pandia will parse it into a JSON tree.' },
       { q: 'How are arrays represented?', a: 'An array becomes one element named after its key, with an item element for each entry. Nested objects keep their structure.' },
-      { q: 'Does it work offline and on large files?', a: 'Yes — conversion runs locally with no upload, and there is no size limit on opening the source document.' },
+      { q: 'Does it work offline and on large files?', a: 'Yes — conversion runs locally with no upload, and it opens source files up to 10 GB. Export works on documents up to 200 MB.' },
     ],
   },
 ];

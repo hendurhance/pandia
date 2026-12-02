@@ -26,6 +26,7 @@ table { border-collapse: collapse; }
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
   background: var(--page-bg);
   color-scheme: dark;
 }
@@ -200,16 +201,6 @@ html {
 .pandia-page .spine::before { left: 32px; }
 .pandia-page .spine::after  { right: 32px; }
 
-.pandia-page .eyebrow {
-  font-family: var(--mono);
-  font-size: var(--fs-xs); font-weight: 500;
-  letter-spacing: 0.20em; text-transform: uppercase;
-  color: var(--page-dim);
-  display: inline-flex; align-items: center; gap: 10px;
-}
-.pandia-page .eyebrow .tick { width: 7px; height: 7px; background: var(--accent); flex-shrink: 0; }
-.pandia-page .eyebrow .num { color: var(--page-faint); }
-
 .pandia-page .kbd {
   font-family: var(--mono); font-size: var(--fs-xs); color: var(--page-dim);
   border: 1px solid var(--page-rule-2); padding: 1px 6px; background: var(--page-card);
@@ -331,31 +322,32 @@ html {
 
 .pandia-page .docs-prose { font-family: var(--disp); color: var(--page-dim); max-width: 760px; }
 .pandia-page .docs-prose > :first-child { margin-top: 0; }
+.pandia-page .docs-prose > h2:first-child { border-top: 0; padding-top: 0; }
 .pandia-page .docs-prose h1 { font-family: var(--disp); font-size: clamp(32px, 4vw, 42px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.05; color: var(--page-text); }
-.pandia-page .docs-prose h1 + .lead, .pandia-page .docs-prose .lead { font-size: 18px; color: var(--page-dim); line-height: 1.6; margin-top: 16px; }
+.pandia-page .docs-prose h1 + .lead, .pandia-page .docs-prose .lead { font-size: var(--fs-lg); color: var(--page-dim); line-height: 1.6; margin-top: 16px; }
 .pandia-page .docs-prose h2 {
-  font-family: var(--disp); font-size: 23px; font-weight: 700; letter-spacing: -0.02em; color: var(--page-text);
+  font-family: var(--disp); font-size: var(--fs-2xl); font-weight: 700; letter-spacing: -0.02em; color: var(--page-text);
   margin-top: 52px; padding-top: 26px; border-top: 1px solid var(--page-rule); scroll-margin-top: 84px;
 }
-.pandia-page .docs-prose h3 { font-family: var(--disp); font-size: 17px; font-weight: 600; color: var(--page-text); margin-top: 32px; scroll-margin-top: 84px; }
-.pandia-page .docs-prose p { font-size: 15.5px; line-height: 1.72; margin-top: 16px; }
+.pandia-page .docs-prose h3 { font-family: var(--disp); font-size: var(--fs-lg); font-weight: 600; color: var(--page-text); margin-top: 32px; scroll-margin-top: 84px; }
+.pandia-page .docs-prose p { font-size: var(--fs-base); line-height: 1.72; margin-top: 16px; }
 .pandia-page .docs-prose a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
 .pandia-page .docs-prose a:hover { color: var(--page-text); }
 .pandia-page .docs-prose strong { color: var(--page-text); font-weight: 600; }
 .pandia-page .docs-prose em { font-style: italic; }
 .pandia-page .docs-prose ul, .pandia-page .docs-prose ol { margin-top: 16px; padding-left: 4px; display: flex; flex-direction: column; gap: 9px; }
-.pandia-page .docs-prose li { font-size: 15.5px; line-height: 1.6; padding-left: 22px; position: relative; }
+.pandia-page .docs-prose li { font-size: var(--fs-base); line-height: 1.6; padding-left: 22px; position: relative; }
 .pandia-page .docs-prose ul > li::before { content: ""; position: absolute; left: 0; top: 11px; width: 7px; height: 1.5px; background: var(--accent); }
 .pandia-page .docs-prose ol { counter-reset: dl; }
 .pandia-page .docs-prose ol > li { counter-increment: dl; }
-.pandia-page .docs-prose ol > li::before { content: counter(dl); position: absolute; left: 0; top: 0; font-family: var(--mono); font-size: 11px; color: var(--accent-text); }
+.pandia-page .docs-prose ol > li::before { content: counter(dl); position: absolute; left: 0; top: 0; font-family: var(--mono); font-size: var(--fs-xs); color: var(--accent-text); }
 .pandia-page .docs-prose li ul, .pandia-page .docs-prose li ol { margin-top: 9px; }
 .pandia-page .docs-prose code { font-family: var(--mono); font-size: 0.86em; color: var(--page-text); background: var(--page-bg-3); border: 1px solid var(--page-rule); padding: 1px 6px; }
 .pandia-page .docs-prose pre {
   margin-top: 20px; background: var(--app-edit); border: 1px solid var(--app-rule); color: var(--app-text);
-  font-family: var(--mono); font-size: 13px; line-height: 1.7; padding: 16px 18px; overflow-x: auto;
+  font-family: var(--mono); font-size: var(--fs-sm); line-height: 1.7; padding: 16px 18px; overflow-x: auto;
 }
-.pandia-page .docs-prose pre code { background: 0; border: 0; padding: 0; color: inherit; font-size: 13px; }
+.pandia-page .docs-prose pre code { background: 0; border: 0; padding: 0; color: inherit; font-size: var(--fs-sm); }
 .pandia-page .docs-prose pre .c { color: var(--app-faint); } /* comment */
 .pandia-page .docs-prose pre .s { color: var(--s-string); }
 .pandia-page .docs-prose pre .n { color: var(--s-number); }
@@ -364,31 +356,32 @@ html {
 .pandia-page .docs-prose pre .nu { color: var(--s-null); font-style: italic; }
 .pandia-page .docs-prose hr { border: 0; border-top: 1px solid var(--page-rule); margin: 40px 0; }
 .pandia-page .docs-prose kbd, .pandia-page .docs-prose .kbd {
-  font-family: var(--mono); font-size: 11.5px; color: var(--page-text); background: var(--page-bg-2);
+  font-family: var(--mono); font-size: var(--fs-xs); color: var(--page-text); background: var(--page-bg-2);
   border: 1px solid var(--page-rule-2); border-bottom-width: 2px; padding: 1px 6px; white-space: nowrap;
 }
 .pandia-page .docs-prose blockquote, .pandia-page .docs-prose .callout {
   margin-top: 20px; padding: 14px 18px; border-left: 2px solid var(--accent); background: var(--page-bg-2);
-  font-size: 14.5px; line-height: 1.6;
+  font-size: var(--fs-md); line-height: 1.6;
 }
 .pandia-page .docs-prose .callout.warn { border-left-color: var(--amber); }
 .pandia-page .docs-prose .callout.warn strong:first-child, .pandia-page .docs-prose .callout strong:first-child { color: var(--page-text); }
 .pandia-page .docs-prose blockquote p:first-child, .pandia-page .docs-prose .callout p:first-child { margin-top: 0; }
-.pandia-page .docs-prose table { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 14px; }
+.pandia-page .docs-prose table { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: var(--fs-md); }
 .pandia-page .docs-prose th, .pandia-page .docs-prose td { text-align: left; padding: 9px 14px; border: 1px solid var(--page-rule); vertical-align: top; }
-.pandia-page .docs-prose th { font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--page-faint); background: var(--page-bg-2); font-weight: 500; }
+.pandia-page .docs-prose th { font-family: var(--disp); font-size: var(--fs-sm); color: var(--page-text); background: var(--page-bg-2); font-weight: 600; }
 .pandia-page .docs-prose td code { font-size: 0.85em; }
 .pandia-page .docs-prose img { max-width: 100%; height: auto; border: 1px solid var(--page-rule); margin-top: 22px; }
 .pandia-page .docs-prose .doc-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 22px; }
+.pandia-page .docs-prose .doc-cards:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
 .pandia-page .docs-prose .doc-card { border: 1px solid var(--page-rule); padding: 18px; background: var(--page-card); }
-.pandia-page .docs-prose .doc-card h3 { margin-top: 0; font-size: 15px; }
-.pandia-page .docs-prose .doc-card p { margin-top: 6px; font-size: 13.5px; }
+.pandia-page .docs-prose .doc-card h3 { margin-top: 0; font-size: var(--fs-base); }
+.pandia-page .docs-prose .doc-card p { margin-top: 6px; font-size: var(--fs-md); }
 .pandia-page .docs-prose .doc-card.col-2 { grid-column: span 2; }
 
 .pandia-page .lp-hero { padding-bottom: 72px; }
 .pandia-page .lp-hero h1 {
   font-family: var(--disp); font-size: clamp(40px, 6.4vw, 78px); font-weight: 800;
-  letter-spacing: -0.04em; line-height: 0.98; color: var(--page-text); margin-top: 22px;
+  letter-spacing: -0.04em; line-height: 0.98; color: var(--page-text);
 }
 .pandia-page .lp-hero h1 em { font-style: normal; color: var(--accent-text); }
 .pandia-page .lp-sub {
@@ -396,9 +389,11 @@ html {
   line-height: 1.6; max-width: 58ch; margin-top: 24px;
 }
 .pandia-page .lp-cta { display: flex; align-items: center; gap: 16px; margin-top: 34px; flex-wrap: wrap; }
-.pandia-page .lp-trust { font-family: var(--mono); font-size: 11.5px; color: var(--page-faint); letter-spacing: 0.04em; margin-top: 22px; }
-.pandia-page .docs-prose .lp-related { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--page-rule); font-size: 14px; }
+.pandia-page .lp-trust { font-family: var(--mono); font-size: var(--fs-xs); color: var(--page-faint); letter-spacing: 0.04em; margin-top: 22px; }
+.pandia-page .lp-related a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
+.pandia-page .lp-related { font-family: var(--disp); color: var(--page-dim); margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--page-rule); font-size: var(--fs-md); }
 @media (max-width: 560px) {
+  .pandia-page .docs-prose .doc-cards, .pandia-page .docs-prose .doc-cards:has(> :nth-child(4):last-child) { grid-template-columns: 1fr; }
   .pandia-page .lp-cta { flex-direction: column; align-items: stretch; }
   .pandia-page .lp-cta .btn { width: 100%; justify-content: center; }
 }

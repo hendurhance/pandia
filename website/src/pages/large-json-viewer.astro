@@ -10,7 +10,7 @@ const description = 'Open large JSON files instantly, from hundreds of MB to mul
 const faqItems = [
   {
     q: 'How large a JSON file can Pandia open?',
-    a: "There's no cap on opening or viewing. At 10 MB and up, Pandia switches to lazy zero-copy slicing (backed by sonic-rs) — it opens the file without parsing the whole tree and only ever loads the slice on screen, so hundreds of MB or multiple GB open instantly. Only whole-document edit, export and validation materialize the root, which sets a ~200 MB ceiling for those specific operations.",
+    a: "Pandia opens and views files up to 10 GB. At 10 MB and up, Pandia switches to lazy zero-copy slicing (backed by sonic-rs) — it opens the file without parsing the whole tree and only ever loads the slice on screen, so hundreds of MB or multiple GB open instantly. Only whole-document edit, export and validation materialize the root, which sets a ~200 MB ceiling for those specific operations.",
   },
   {
     q: 'How do I open a large JSON file without it crashing?',
@@ -37,7 +37,6 @@ const faqItems = [
 >
       <section class="block lp-hero">
         <div class="wrap">
-          <span class="eyebrow iv"><span class="tick"></span>Large JSON files</span>
           <h1 class="iv">The JSON viewer<br />for <em>large files</em>.</h1>
           <p class="lp-sub iv">Open multi-gigabyte JSON the instant you click it — no frozen browser tab,
           no “file too large”, no upload. Pandia is a free, native desktop app that streams only the
@@ -46,7 +45,7 @@ const faqItems = [
             <a href="/download" class="btn btn-primary">Download free<span class="os"> · macOS, Windows, Linux</span></a>
             <a href="/docs/performance" class="btn btn-ghost">How it works →</a>
           </div>
-          <p class="lp-trust iv">Offline · No upload · No file-size limit on opening · Apache-2.0</p>
+          <p class="lp-trust iv">Offline · No upload · Opens up to 10 GB · Apache-2.0</p>
         </div>
       </section>
 
@@ -71,7 +70,7 @@ const faqItems = [
             </ul>
 
             <div class="doc-cards">
-              <div class="doc-card"><h3>No size limit on opening</h3><p>Hundreds of MB, multiple GB — opens instantly, scrolls without lag.</p></div>
+              <div class="doc-card"><h3>Opens up to 10 GB</h3><p>Hundreds of MB or several GB — opens instantly, scrolls without lag.</p></div>
               <div class="doc-card"><h3>Fully offline</h3><p>Native Rust + Tauri app. Your file never leaves your machine.</p></div>
               <div class="doc-card"><h3>Free &amp; open source</h3><p>Apache-2.0 for macOS, Windows and Linux. No accounts, no telemetry.</p></div>
             </div>

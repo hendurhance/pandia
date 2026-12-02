@@ -28,8 +28,7 @@ const collection = {
     <main>
       <section class="block lp-hero">
         <div class="wrap">
-          <span class="eyebrow iv"><span class="tick"></span>Guides</span>
-          <h1 class="iv">JSON, at <em>any size</em>.</h1>
+          <h1 class="iv">JSON, up to <em>10 GB</em>.</h1>
           <p class="lp-sub iv">Practical, no-nonsense guides for opening, viewing and fixing large or awkward JSON —
           on Windows, Mac and Linux. From the team behind Pandia, the native JSON workbench.</p>
         </div>
@@ -59,14 +58,16 @@ const collection = {
 </Layout>
 
 <style is:global>
-  .pandia-page .guide-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .pandia-page .guide-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .pandia-page .guide-card:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+  @media (max-width: 760px) { .pandia-page .guide-grid { grid-template-columns: 1fr; } }
   .pandia-page .guide-card {
     display: flex; flex-direction: column; gap: 10px; padding: 26px 26px 22px; min-height: 180px;
     border: 1px solid var(--page-rule); background: var(--page-card);
     transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
   }
   .pandia-page .guide-card:hover { border-color: var(--accent-line); transform: translateY(-2px); }
-  .pandia-page .guide-card-t { font-family: var(--disp); font-size: 19px; font-weight: 700; color: var(--page-text); letter-spacing: -0.01em; line-height: 1.2; }
-  .pandia-page .guide-card-d { font-family: var(--disp); font-size: 14px; color: var(--page-dim); line-height: 1.55; }
-  .pandia-page .guide-card-go { margin-top: auto; font-family: var(--mono); font-size: 12px; color: var(--accent-text); letter-spacing: 0.02em; }
+  .pandia-page .guide-card-t { font-family: var(--disp); font-size: var(--fs-xl); font-weight: 700; color: var(--page-text); letter-spacing: -0.01em; line-height: 1.2; }
+  .pandia-page .guide-card-d { font-family: var(--disp); font-size: var(--fs-md); color: var(--page-dim); line-height: 1.55; max-width: 68ch; }
+  .pandia-page .guide-card-go { margin-top: auto; font-family: var(--mono); font-size: var(--fs-sm); color: var(--accent-text); letter-spacing: 0.02em; }
 </style>

@@ -30,7 +30,6 @@ function inline(md: string): string {
     <main>
       <section class="block cl-top">
         <div class="wrap cl-top-in">
-          <span class="eyebrow"><span class="tick"></span>Changelog</span>
           <h1>What's <em>new</em>.</h1>
           <p>Every Pandia release and what changed. Want the latest build? Head to the
           <a href="/download">download page</a>.</p>
@@ -81,7 +80,7 @@ function inline(md: string): string {
     .pandia-page.cl-page .cl-top-in { max-width: 760px; }
     .pandia-page.cl-page .cl-top h1 {
       font-family: var(--disp); font-size: clamp(42px, 6vw, 72px); font-weight: 700;
-      letter-spacing: -0.035em; line-height: 0.98; margin-top: 16px; color: var(--page-text);
+      letter-spacing: -0.035em; line-height: 0.98; color: var(--page-text);
     }
     .pandia-page.cl-page .cl-top h1 em { font-style: normal; color: var(--accent-text); }
     .pandia-page.cl-page .cl-top p {
@@ -96,26 +95,27 @@ function inline(md: string): string {
       display: grid; grid-template-columns: 210px 1fr; gap: 48px;
       padding: 48px 0; border-top: 1px solid var(--page-rule);
     }
+    .pandia-page.cl-page .cl-rel:first-child { border-top: 0; padding-top: 16px; }
     .pandia-page.cl-page .cl-meta { position: relative; }
     .pandia-page.cl-page .cl-ver { font-family: var(--disp); font-size: 30px; font-weight: 700; letter-spacing: -0.03em; color: var(--page-text); }
     .pandia-page.cl-page .cl-tag {
-      display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: 10px;
-      letter-spacing: 0.12em; text-transform: uppercase; padding: 3px 9px; border: 1px solid var(--accent-line);
+      display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: var(--fs-xs);
+      padding: 3px 9px; border: 1px solid var(--accent-line);
       color: var(--accent-text); background: var(--accent-soft);
     }
     .pandia-page.cl-page .cl-tag.stable { color: var(--green); border-color: var(--green); background: transparent; }
-    .pandia-page.cl-page .cl-date { display: block; margin-top: 14px; font-family: var(--mono); font-size: 12px; color: var(--page-faint); letter-spacing: 0.03em; }
-    .pandia-page.cl-page .cl-link { display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: 12px; color: var(--page-dim); }
+    .pandia-page.cl-page .cl-date { display: block; margin-top: 14px; font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-faint); letter-spacing: 0.03em; }
+    .pandia-page.cl-page .cl-link { display: inline-block; margin-top: 10px; font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-dim); }
     .pandia-page.cl-page .cl-link:hover { color: var(--accent-text); }
 
     .pandia-page.cl-page .cl-group + .cl-group { margin-top: 26px; }
     .pandia-page.cl-page .cl-group-label {
-      font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
-      color: var(--page-faint); margin-bottom: 4px;
+      font-family: var(--disp); font-size: var(--fs-md); font-weight: 600; color: var(--accent-text);
+      margin-bottom: 4px;
     }
     .pandia-page.cl-page .cl-changes { list-style: none; display: flex; flex-direction: column; }
     .pandia-page.cl-page .cl-changes li {
-      font-family: var(--disp); font-size: 15.5px; color: var(--page-dim); line-height: 1.5;
+      font-family: var(--disp); font-size: var(--fs-base); color: var(--page-dim); line-height: 1.5;
       padding: 12px 0 12px 22px; border-top: 1px solid var(--page-rule); position: relative;
     }
     .pandia-page.cl-page .cl-changes li:first-child { border-top: 0; }
@@ -123,7 +123,7 @@ function inline(md: string): string {
       display: block; color: var(--page-text); font-weight: 600; letter-spacing: -0.01em;
     }
     .pandia-page.cl-page .cl-note-detail {
-      display: block; margin-top: 5px; color: var(--page-dim); font-size: 14.5px; line-height: 1.55;
+      display: block; margin-top: 5px; color: var(--page-dim); font-size: var(--fs-md); line-height: 1.55;
     }
     .pandia-page.cl-page .cl-changes code {
       font-family: var(--mono); font-size: 0.86em; padding: 1px 5px;
@@ -137,7 +137,7 @@ function inline(md: string): string {
 
     .pandia-page.cl-page .cl-foot {
       margin-top: 12px; padding-top: 32px; border-top: 1px solid var(--page-rule);
-      font-family: var(--mono); font-size: 12.5px; color: var(--page-faint);
+      font-family: var(--mono); font-size: var(--fs-sm); color: var(--page-faint);
     }
     .pandia-page.cl-page .cl-foot a { color: var(--page-dim); text-decoration: underline; text-underline-offset: 2px; }
     .pandia-page.cl-page .cl-foot a:hover { color: var(--page-text); }

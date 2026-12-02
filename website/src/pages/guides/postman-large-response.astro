@@ -17,7 +17,7 @@ const faqItems = [
   },
   {
     q: 'Does Pandia replace Postman?',
-    a: 'No. Keep Postman for building and sending requests, collections and auth. Use Pandia to read, search, validate and compare the JSON that comes back, at any size.',
+    a: 'No. Keep Postman for building and sending requests, collections and auth. Use Pandia to read, search, validate and compare the JSON that comes back, up to 10 GB.',
   },
   {
     q: 'Is the response uploaded anywhere?',
@@ -35,7 +35,7 @@ const faqItems = [
 >
   <h1>Postman response too large? Open it in Pandia</h1>
   <p class="lead">Postman is built for sending requests, not for reading a 300 MB response. Here's how to get
-  the same response into Pandia, where it loads instantly whatever the size.</p>
+  the same response into Pandia, where it loads instantly, up to 10 GB.</p>
 
   <p>Ask an API for a full export and Postman starts to struggle. The response pane slows down, the app stops
   responding, or you get "Maximum response size reached". That isn't a bug in your request. Postman renders
@@ -62,7 +62,7 @@ const faqItems = [
     <li>Open the dropdown next to <strong>Send</strong> in Postman and choose <strong>Send and Download</strong>.
     Postman saves the response as a file instead of rendering it.</li>
     <li>Drag the saved file into Pandia, or run <code>pandia response.json</code> if you've installed the
-    <a href="/docs/command-line">terminal command</a>. It opens immediately, at any size.</li>
+    <a href="/docs/command-line">terminal command</a>. It opens immediately, up to 10 GB.</li>
   </ol>
 
   <h2>What you get in Pandia</h2>
@@ -92,7 +92,7 @@ const faqItems = [
     <tbody>
       <tr><td>Build and send requests</td><td>Best</td><td>Sends a pasted cURL command</td></tr>
       <tr><td>Collections, environments, auth</td><td>Yes</td><td>No</td></tr>
-      <tr><td>Read a response over 50 MB</td><td>Save it to a file</td><td>Opens any size</td></tr>
+      <tr><td>Read a response over 50 MB</td><td>Save it to a file</td><td>Opens up to 10 GB</td></tr>
       <tr><td>Filter an array of objects</td><td>Not as a table</td><td>Grid with column filters</td></tr>
       <tr><td>Compare two responses side by side</td><td>Not built in</td><td>Structural Compare</td></tr>
     </tbody>

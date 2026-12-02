@@ -5,7 +5,7 @@ import { converters } from '../data/converters';
 const path = '/json-converter';
 
 const title = 'JSON Converter — Convert, Validate & Repair JSON';
-const description = 'A native JSON converter: generate types for 10 languages, convert to YAML, CSV and XML, and diff, validate or repair. Local, offline, any file size.';
+const description = 'A native JSON converter: generate types for 10 languages, convert to YAML, CSV and XML, and diff, validate or repair. Local and offline.';
 
 const types = converters.filter((c) => c.kind === 'type');
 const formats = converters.filter((c) => c.kind === 'format');
@@ -16,7 +16,7 @@ const tools = [
 ];
 
 const faqItems = [
-  { q: 'Is Pandia an online JSON converter?', a: 'No — it’s a native desktop app, which is the point: your data is converted locally and never uploaded, and there’s no size limit on the file you open.' },
+  { q: 'Is Pandia an online JSON converter?', a: 'No — it’s a native desktop app, which is the point: your data is converted locally and never uploaded, and it opens files up to 10 GB.' },
   { q: 'What can it convert JSON to?', a: 'Type definitions for 10 languages (TypeScript, Rust, Go, Kotlin, Python, PHP, Java, Dart, Zod and JSON Schema), and data formats including YAML, CSV and XML. It also diffs, validates and repairs JSON.' },
 ];
 
@@ -31,15 +31,14 @@ const faqItems = [
 >
       <section class="block lp-hero">
         <div class="wrap">
-          <span class="eyebrow iv"><span class="tick"></span>JSON toolkit</span>
           <h1 class="iv">The JSON <em>converter</em>.</h1>
           <p class="lp-sub iv">Generate types for 10 languages, convert between JSON, YAML, CSV and XML, and diff,
-          validate or repair — all in one native app that runs locally on files of any size. Nothing uploaded.</p>
+          validate or repair — all in one native app that runs locally. Nothing uploaded.</p>
           <div class="lp-cta iv">
             <a href="/download" class="btn btn-primary">Download free<span class="os"> · macOS, Windows, Linux</span></a>
             <a href="/large-json-viewer" class="btn btn-ghost">Large JSON viewer →</a>
           </div>
-          <p class="lp-trust iv">Local · No upload · No size limit on opening · Apache-2.0</p>
+          <p class="lp-trust iv">Local · No upload · Opens up to 10 GB · Apache-2.0</p>
         </div>
       </section>
 
@@ -47,11 +46,11 @@ const faqItems = [
         <div class="wrap">
           <div class="hub-group iv">
             <h2>Generate types from JSON</h2>
-            <div class="hub-grid">
+            <p class="hub-p">Idiomatic types for 10 languages, with optional and nullable fields inferred from your data.</p>
+            <div class="hub-grid five">
               {types.map((c) => (
                 <a class="hub-card" href={`/json-to-${c.slug}`}>
                   <span class="hub-t">JSON to {c.name}</span>
-                  <span class="hub-d">{c.kind === 'type' ? `Idiomatic ${c.name} types, inferred.` : ''}</span>
                 </a>
               ))}
             </div>
@@ -59,11 +58,11 @@ const faqItems = [
 
           <div class="hub-group iv">
             <h2>Convert formats</h2>
+            <p class="hub-p">Export to each format, and open each one back as JSON.</p>
             <div class="hub-grid">
               {formats.map((c) => (
                 <a class="hub-card" href={`/json-to-${c.slug}`}>
                   <span class="hub-t">JSON to {c.name}</span>
-                  <span class="hub-d">Convert and export, both directions.</span>
                 </a>
               ))}
             </div>
@@ -81,12 +80,12 @@ const faqItems = [
             </div>
           </div>
 
-          <div class="docs-prose" style="margin-top:8px">
-            <h2>Convert JSON locally — at any size</h2>
+          <div class="docs-prose" style="margin-top:64px">
+            <h2>Convert JSON without uploading it</h2>
             <p>Online converters make you paste or upload your document to a server before they do anything.
             That's a non-starter for JSON that holds secrets, customer data or a multi-gigabyte export — and most
             web tools give up past a few megabytes anyway. Pandia runs every conversion on your machine: nothing
-            is uploaded, and there's no size limit on the file you open.</p>
+            is uploaded, and it opens files up to 10 GB.</p>
             <p>Each converter here is the same engine Pandia uses internally — deterministic output, idiomatic per
             language, and fast enough to run on files far too large for a browser tab. Pick a target, open your
             JSON, and copy or export the result.</p>
@@ -108,16 +107,21 @@ const faqItems = [
 <style is:global>
   .pandia-page .hub-group + .hub-group { margin-top: 44px; }
   .pandia-page .hub-group h2 {
-    font-family: var(--disp); font-size: 22px; font-weight: 700; letter-spacing: -0.02em;
+    font-family: var(--disp); font-size: var(--fs-2xl); font-weight: 700; letter-spacing: -0.02em;
     color: var(--page-text); margin-bottom: 20px;
   }
-  .pandia-page .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+  .pandia-page .hub-group h2:has(+ .hub-p) { margin-bottom: 6px; }
+  .pandia-page .hub-p { font-family: var(--disp); font-size: var(--fs-md); color: var(--page-dim); margin-bottom: 20px; }
+  .pandia-page .hub-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .pandia-page .hub-grid.five { grid-template-columns: repeat(5, 1fr); }
   .pandia-page .hub-card {
     display: flex; flex-direction: column; gap: 6px; padding: 18px 20px;
     border: 1px solid var(--page-rule); background: var(--page-card);
     transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
   }
   .pandia-page .hub-card:hover { border-color: var(--accent-line); transform: translateY(-2px); }
-  .pandia-page .hub-t { font-family: var(--disp); font-size: 16px; font-weight: 600; color: var(--page-text); }
-  .pandia-page .hub-d { font-family: var(--mono); font-size: 12px; color: var(--page-dim); line-height: 1.5; }
+  .pandia-page .hub-t { font-family: var(--disp); font-size: var(--fs-base); font-weight: 600; color: var(--page-text); }
+  .pandia-page .hub-d { font-family: var(--disp); font-size: var(--fs-sm); color: var(--page-dim); line-height: 1.5; }
+  @media (max-width: 940px) { .pandia-page .hub-grid, .pandia-page .hub-grid.five { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .pandia-page .hub-grid { grid-template-columns: 1fr; } }
 </style>

@@ -18,12 +18,10 @@ import DocsLayout from '../../layouts/DocsLayout.astro';
   slicing</strong> (powered by <code>sonic-rs</code>). Instead of parsing the entire tree, Pandia
   only loads the slice currently on screen. Opening, scrolling, and expanding never parse the whole
   document, so a 3 GB file feels the same as a 30 KB one.</p>
-  <p>There is <strong>no cap on opening or viewing</strong>. Whatever the size, you can open the
-  file and browse it.</p>
+  <p>You can open and browse any file up to <strong>10 GB</strong>.</p>
   <div class="callout">
     <p><strong>Note —</strong> don't confuse the lazy threshold with a limit. The 10 MB mark is
-    where Pandia <em>starts</em> slicing for speed — it is not a ceiling. Opening and viewing
-    remain uncapped at any size.</p>
+    where Pandia <em>starts</em> slicing for speed — it is not a ceiling.</p>
   </div>
 
   <h2>The 200 MB ceiling</h2>
@@ -34,7 +32,7 @@ import DocsLayout from '../../layouts/DocsLayout.astro';
     These are limited to documents of 200 MB or less. Opening and browsing a larger file still
     works; only those whole-document operations are unavailable above the ceiling.</p>
     <p>Type generation is an exception: it infers types by streaming over the lazy document, so it
-    works at any size — the 200 MB ceiling only applies when generating a JSON Schema, which
+    works on any file you can open — the 200 MB ceiling only applies when generating a JSON Schema, which
     materializes the whole document.</p>
   </div>
 
